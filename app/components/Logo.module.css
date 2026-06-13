@@ -1,0 +1,45 @@
+.badge {
+  width: 170px;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  position: relative;
+  flex: none;
+  overflow: hidden;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow:
+    0 14px 38px rgba(0, 18, 52, 0.18),
+    0 3px 10px rgba(0, 18, 52, 0.1);
+}
+
+.image {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 146%;
+  height: auto;
+  max-width: none;
+  flex: none;
+  display: block;
+  object-fit: contain;
+  object-position: center;
+  transform: translate(-50%, -46.5%);
+}
+
+.badge:focus-visible {
+  outline: 3px solid #54c1e8;
+  outline-offset: 5px;
+}
+
+@media (max-width: 900px) {
+  .badge {
+    width: 150px;
+  }
+}
+
+@media (max-width: 600px) {
+  .badge {
+    width: 120px;
+  }
+}
